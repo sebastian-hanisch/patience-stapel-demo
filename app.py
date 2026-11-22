@@ -262,7 +262,7 @@ _show(verdict5)
 st.markdown("**Dieselbe Folge, zwei Belegungen** (die Folge aus der Seitenleiste bzw. der Eingabe von oben)")
 if a.art == "perm" and n_folge:
     if a.sofort is None:
-        st.warning(f"„Sofort“ ist für n = {n_folge} nicht gerechnet (Obergrenze n = {S.SOFORT_N_MAX}; darüber hat die Rechenzeit einen langen Ausläufer).")
+        st.warning(f"„Sofort“ ist für n = {n_folge} nicht gerechnet (Obergrenze n = {S.SOFORT_N_MAX}; darüber hat die Rechenzeit einen langen Tail).")
     else:
         k_s, zuordnung = a.sofort
         sofort_stapel = [[x for x, z in zip(a.folge, zuordnung) if z == c] for c in range(k_s)]

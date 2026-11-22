@@ -38,5 +38,5 @@ GRENZEN = """
 | **Erst alles einlagern, dann abholen** | Mit Zwischenausgabe braucht man im Mittel über alle 3 628 800 Folgen mit n = 10 nur 3,337 statt 4,335 Stapel (Experiment 5). | Experiment 5 |
 | **Alle Ränge verschieden** | Bei Gleichständen entscheidet die Regel für Gleiche: bei den Zielgruppen (2, 2, 2, 2) brauchen die beiden Lesarten (Gleiche teilen sich einen Stapel, Gleiche getrennt) in 2 062 von 2 520 Anordnungen verschieden viele Stapel. | Preset „Zielgruppen mit Gleichständen“ |
 | **Ausgedachtes Ankunftsmodell** | Modell U und V sind keine reale Ankunftsfolge; andere Verweilzeitverteilungen sind nicht gemessen. | [`mehrhafenstau-demo`](https://github.com/sebastian-hanisch/mehrhafenstau-demo) |
-| **n höchstens 10 exakt, 20 Stichprobe** | Darüber sagt die Demo nichts; „sofort“ ist nur bis n = 24 gerechnet (Rechenzeit mit langem Ausläufer). | – |
+| **n höchstens 10 exakt, 20 Stichprobe** | Darüber sagt die Demo nichts; „sofort“ ist nur bis n = 24 gerechnet (Rechenzeit mit langem Tail). | – |
 """

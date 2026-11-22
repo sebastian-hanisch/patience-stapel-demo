@@ -2,7 +2,7 @@
 
 Zwei Container i < j (Ankunftsreihenfolge) dürfen nie in denselben Stapel, wenn a_i < a_j und ein späterer Container kleiner als a_i ist
 (Muster 231 aus a_i, a_j und dem späteren Container); die Mindestzahl ist die chromatische Zahl dieses Konfliktgraphen. Gegenprobe in den Tests:
-Simulation aller Zuordnungen. Gerechnet wird mit Rückverfolgung über Bitmasken. Der Rechenaufwand hat einen langen Ausläufer: ab n = 30 dauerte
+Simulation aller Zuordnungen. Gerechnet wird mit Rückverfolgung über Bitmasken. Der Rechenaufwand hat einen langen Tail: ab n = 30 dauerte
 ein Einzelfall in einer früheren Messung bis zu 2,5 Sekunden, bis n = 24 höchstens 8 Millisekunden, darum die Obergrenze SOFORT_N_MAX und ein Knotenbudget.
 
 Eigene Fassung dieses Repos, nichts aus anderen Demos importiert."""
