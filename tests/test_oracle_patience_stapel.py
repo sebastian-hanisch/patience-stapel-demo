@@ -218,7 +218,7 @@ def test_sofort_gleich_nachspielen_n_6():
 
 
 def test_sofort_hoechstens_zwei_gegen_zaehlfolge_a216040():
-    erwartet = {1: 1, 2: 2, 3: 6, 4: 23, 5: 103, 6: 513, 7: 2760, 8: 15741}     # n <= 7 laut Quellenbericht (A216040), n = 8 eigene Zählung
+    erwartet = {1: 1, 2: 2, 3: 6, 4: 23, 5: 103, 6: 513, 7: 2760, 8: 15741}     # OEIS A216040 (online gelesen)
     for n, zahl in erwartet.items():
         assert sum(1 for p in permutations(range(1, n + 1)) if S.sofort_min(p) <= 2) == zahl, n
 

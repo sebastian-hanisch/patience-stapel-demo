@@ -326,7 +326,7 @@ $$\min k \quad \text{so, dass } \{1,\dots,n\} = B_1 \cup \dots \cup B_k,\; B_j \
 
 $$k^{*}(\pi) = \ell(\pi).$$
 
-Beweis in zwei Schritten (eigene Überlegung, Mirsky für die Ordnung „früher und kleiner“): zwei Container einer wachsenden Teilfolge liegen nie im selben fallenden Stapel, also $k^{*} \ge \ell$. Legt „erster passender“ einen Container auf Stapel $j$, so endet in der Spitze von Stapel $j-1$ eine wachsende Teilfolge der Länge $j-1$, an die er sich anschließt: höchstens $\ell$ Stapel.
+Beweis in zwei Schritten (Lemma 1 bei Aldous und Diaconis, hier für die Container-Stapel formuliert): zwei Container einer wachsenden Teilfolge liegen nie im selben fallenden Stapel, also $k^{*} \ge \ell$. Legt „erster passender“ einen Container auf Stapel $j$, so endet in der Spitze von Stapel $j-1$ eine wachsende Teilfolge der Länge $j-1$, an die er sich anschließt: höchstens $\ell$ Stapel.
 
 **Wachsende Stapel** (ein Container nur auf einen kleineren) brauchen $\ell^{-}(\pi)$ Stapel; dort liegt aber jeder Container, der nicht unten liegt, über einem kleineren, die Stapel sind nicht blockierfrei.
 
@@ -339,8 +339,8 @@ $$s(\pi) \le \ell(\pi).$$
 Der Grund: Die Stapel von Patience sind unabhängige Mengen dieses Graphen, jede verzögerte Belegung ist also auch eine sofortige.
 
 **Quellen** (nur so zitiert, wie sie gelesen sind): Aldous und Diaconis, „Longest increasing subsequences: from patience sorting to the Baik–Deift–Johansson theorem“, Bulletin of the AMS 36 (1999), Lemma 1 (Patience legt genau $\ell(\pi)$ Stapel, jede legale Strategie mindestens so viele; gelesen in der Fassung der Berkeley-Kopie).
-Schensted, „Longest increasing and decreasing subsequences“, Canadian Journal of Mathematics 13 (1961), Satz 1 und 2 (LIS und LDS am Einfügetableau). Tarjan, Vorfassung 1971 (Stanford-Bericht), Lemma 3: blockierfreie Ablage in $m$ Stapeln genau dann, wenn $\ell \le m$ (die Fassung im Journal of the ACM von 1972 ist nicht gelesen).
-Dass „in $m$ parallelen Stapeln sortierbar genau dann, wenn der Konfliktgraph $m$-färbbar ist“, steht hier nur über Tarjan 1971 und Bóna als Zitat. Alles Übrige sind eigene Nachrechnungen in diesem Modell.
+Schensted, „Longest increasing and decreasing subsequences“, Canadian Journal of Mathematics 13 (1961), Satz 1 und 2 (LIS und LDS als Spalten und Zeilen des Einfügetableaus). Tarjan, Vorfassung 1971 (Stanford-Bericht STAN-CS-71-213), Lemma 3: blockierfreie Ablage in $m$ parallelen Stapeln genau dann, wenn $\ell \le m$.
+Dass es mit Zwischenausgabe genau dann mit $m$ parallelen Stapeln geht, wenn der Konfliktgraph $m$-färbbar ist, steht in demselben Bericht (dort „union graph“ nach Even und Itai); auch Bóna, „A survey of stack-sorting disciplines“, Electronic Journal of Combinatorics 9(2) (2003), Abschnitt 3, führt die Rückführung auf ein Färbungsproblem auf Even und Itai zurück. Alles Übrige sind eigene Nachrechnungen in diesem Modell.
         """
     )
 
